@@ -4,7 +4,7 @@ NLP-powered classification, topic modelling, and explainability dashboard for me
 
 ## Live demo
 
-Deployed on Streamlit Community Cloud: [link will go here]
+Deployed on Streamlit Community Cloud: https://fyp-dashboard-aahbve57gmrlukhxsx8a5c.streamlit.app/
 
 ## Local setup
 
