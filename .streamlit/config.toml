@@ -1,0 +1,12 @@
+[theme]
+# Force dark theme so the custom dark dashboard CSS is always readable,
+# regardless of the user's system / browser preference.
+base               = "dark"
+primaryColor       = "#2EA8A8"
+backgroundColor    = "#0D1117"
+secondaryBackgroundColor = "#161B22"
+textColor          = "#E6EDF3"
+font               = "sans serif"
+
+[server]
+headless = true

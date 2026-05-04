@@ -1,0 +1,9 @@
+Model,Accuracy,Precision (Macro),Recall (Macro),F1-score (Macro)
+SVM (Tuned),0.7386,0.7497,0.6093,0.654
+XGBoost (Tuned),0.7344,0.7509,0.6001,0.6464
+SVM (Base),0.7326,0.7121,0.6092,0.6462
+SBERT-LR (Tuned),0.722,0.6858,0.5972,0.6283
+XGBoost (Base),0.7201,0.7412,0.5756,0.6242
+SBERT-LR (Base),0.7185,0.696,0.5812,0.6159
+Naive Bayes (Tuned),0.6916,0.7414,0.5147,0.5564
+Naive Bayes (Base),0.6798,0.7715,0.4544,0.4891

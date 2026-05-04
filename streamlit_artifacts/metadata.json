@@ -1,0 +1,13 @@
+{
+  "deploy_model_name": "SVM (Tuned)",
+  "label_names": [
+    "Anxiety",
+    "Bipolar",
+    "Depression",
+    "Normal",
+    "Personality disorder",
+    "Stress",
+    "Suicidal"
+  ],
+  "num_topics": 5
+}

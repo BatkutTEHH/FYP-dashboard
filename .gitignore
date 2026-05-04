@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual envs
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local artifact intermediate folders (NOT streamlit_artifacts — that one IS deployed)
+preprocessed_artifacts/
+modeling_artifacts/
+
+# NLTK downloads (Streamlit Cloud re-downloads at runtime)
+nltk_data/
+
+# Logs
+*.log
